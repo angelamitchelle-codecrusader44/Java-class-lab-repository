@@ -1,10 +1,10 @@
-public class BankAccount{
-    int accountNumber;
-    int accountHolder;
-    String accountType;
-    double balance;
+class BankAccount{
+    private int accountNumber;
+    private String accountHolder;
+    private String accountType;
+    private double balance;
 
-    BankAccount1(int accountNumber, int accountHolder, String accountType, double balance){
+    BankAccount(int accountNumber, String accountHolder, String accountType, double balance){
         this.accountNumber = accountNumber;
         this.accountHolder = accountHolder;
         this.accountType = accountType;
